@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Januarc Games</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    Particle Canvas
+    <canvas id="particleCanvas"></canvas>
+
+    Loading Screen
+    <div id="loadingScreen" class="screen active">
+        <div class="loading-content">
+            <h1 class="game-title">Januarc Games</h1>
+            <div class="loading-spinner"></div>
+        </div>
+    </div>
+
+    Main Menu Screen
+    <div id="mainMenu" class="screen">
+        <div class="main-content">
+            <h1 class="game-title-small">Januarc Games</h1>
+            <button id="startBtn" class="start-button">Mulai</button>
+        </div>
+    </div>
+
+    Game Selection Screen
+    <div id="gameSelection" class="screen">
+        <div class="selection-content">
+            <h2 class="instruction-text">Silahkan pilih permainan</h2>
+            <div class="game-options">
+                <button class="game-option" data-game="hex">
+                    <div class="game-icon">🎨</div>
+                    <h3>Tebak Warna Hex</h3>
+                    <p>Tebak kode warna hexadecimal</p>
+                </button>
+                <button class="game-option" data-game="logic">
+                    <div class="game-icon">🧠</div>
+                    <h3>Permainan Logika</h3>
+                    <p>Uji kemampuan logika anda</p>
+                </button>
+                <button class="game-option" data-game="knowledge">
+                    <div class="game-icon">📚</div>
+                    <h3>Pengetahuan Umum</h3>
+                    <p>Tes wawasan pengetahuan</p>
+                </button>
+            </div>
+            <button id="backToMenu" class="back-button">Kembali</button>
+        </div>
+    </div>
+<br>
+    Game Screen
+    <div id="gameScreen" class="screen">
+        <div class="game-content">
+            <div class="game-header">
+                <h2 id="gameTitle">Game Title</h2>
+                <div class="progress-info">
+                    <span id="questionNumber">1</span> / 20
+                </div>
+            </div>
+
+            <div class="question-container">
+                <div id="questionDisplay" class="question-display"></div>
+                <div id="colorPreview" class="color-preview hidden"></div>
+
+                <div class="hint-container">
+                    <button id="hintBtn" class="hint-button">💡 Bantuan</button>
+                    <div id="hintText" class="hint-text hidden"></div>
+                </div>
+
+                <div class="answers-container">
+                    <button class="answer-option" data-answer="0"></button>
+                    <button class="answer-option" data-answer="1"></button>
+                    <button class="answer-option" data-answer="2"></button>
+                    <button class="answer-option" data-answer="3"></button>
+                </div>
+            </div>
+
+            <div class="game-controls">
+                <button id="backToSelection" class="back-button">Kembali ke Menu</button>
+            </div>
+        </div>
+    </div>
+
+    Results Screen
+    <div id="resultsScreen" class="screen">
+        <div class="results-content">
+            <h2>Hasil Permainan</h2>
+            <div class="score-display">
+                <div class="score-circle">
+                    <span id="finalScore">0</span>
+                    <span class="score-total">/ 20</span>
+                </div>
+            </div>
+            <div class="score-message" id="scoreMessage"></div>
+            <div class="results-actions">
+                <button id="playAgain" class="action-button">Main Lagi</button>
+                <button id="backToSelectionFromResults" class="action-button secondary">Pilih Game Lain</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
